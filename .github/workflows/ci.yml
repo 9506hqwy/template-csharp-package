@@ -21,5 +21,3 @@ permissions:
 jobs:
   build:
     uses: 9506hqwy/actions/.github/workflows/dotnet-ci.yml@main
-    with:
-      use-mono: '1'
