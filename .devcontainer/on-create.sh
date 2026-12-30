@@ -73,3 +73,6 @@ dotnet tool install -g dotnet-trace
 
 # Install CycloneDX
 dotnet tool install -g CycloneDX
+
+# Install ReportGenerator
+dotnet tool install -g dotnet-reportgenerator-globaltool
