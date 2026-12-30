@@ -31,8 +31,8 @@ tasks:
       - |
         set +e
         dotnet package update
-        set -e
         CODE=$?
+        set -e
         [[ $CODE -eq 2 ]] && exit 0
         exit $CODE
       - dotnet package list --vulnerable
