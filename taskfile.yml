@@ -17,6 +17,17 @@ tasks:
     cmds:
       - dotnet test
 
+  deps-update:
+    cmds:
+      - |
+        set +e
+        dotnet package update
+        set -e
+        CODE=$?
+        [[ $CODE -eq 2 ]] && exit 0
+        exit $CODE
+      - dotnet package list --vulnerable
+
   doc-gen:
     cmds:
       - docfx doc/docfx.json

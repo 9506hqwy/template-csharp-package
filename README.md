@@ -58,16 +58,22 @@ dotnet run -c Release --project <Benchmark Project Path>
 
 ### Updating
 
+Update dependency packages.
+
+```sh
+dotnet package update
+```
+
 Check newer depenency packages.
 
 ```sh
-dotnet list package --outdated
+dotnet package list --outdated
 ```
 
 Check vulnerable packages.
 
 ```sh
-dotnet list package --vulnerable
+dotnet package list --vulnerable
 ```
 
 ### License Checking
